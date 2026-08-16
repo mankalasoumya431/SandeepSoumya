@@ -1,0 +1,44 @@
+.monogram {
+  overflow: visible;
+}
+
+.monogram__ring-outer,
+.monogram__ring-inner,
+.monogram__ring-thin {
+  fill: none;
+  stroke: var(--color-gold-line);
+}
+
+.monogram__ring-outer {
+  stroke-width: 1;
+  opacity: 0.8;
+}
+
+.monogram__ring-inner {
+  stroke-width: 0.75;
+  opacity: 0.55;
+}
+
+.monogram__ring-thin {
+  stroke-width: 0.75;
+  opacity: 0.7;
+}
+
+.monogram__petals path {
+  fill: none;
+  stroke: var(--color-gold);
+  stroke-width: 1.1;
+  opacity: 0.75;
+}
+
+.monogram__letter {
+  font-size: 58px;
+  fill: var(--color-maroon-deep);
+  font-weight: 500;
+}
+
+.monogram__flourish {
+  fill: none;
+  stroke: var(--color-gold);
+  stroke-width: 1.4;
+}

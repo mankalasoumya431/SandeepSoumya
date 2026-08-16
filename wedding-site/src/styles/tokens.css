@@ -1,0 +1,63 @@
+:root {
+  /* ---- Color: warm ivory card stock, kumkum maroon, antique gold, banana-leaf green ---- */
+  --color-ivory: #f9f1e2;
+  --color-ivory-deep: #f2e6cd;
+  --color-paper: #fffaf0;
+  --color-ink: #3a2318;
+  --color-ink-soft: #6b4a3a;
+  --color-maroon: #7a1f2b;
+  --color-maroon-deep: #5a1420;
+  --color-gold: #a9762f;
+  --color-gold-bright: #c9a244;
+  --color-gold-line: #c8ab6e;
+  --color-green: #2f4a3c;
+  --color-marigold: #e1a430;
+  --color-blush: #c9827c;
+  --color-blush-deep: #a85f5a;
+
+  /* ---- Typography ---- */
+  --font-display: 'Cormorant Garamond', 'Noto Serif Telugu', serif;
+  --font-body: 'EB Garamond', 'Noto Serif Telugu', serif;
+  --font-telugu: 'Noto Serif Telugu', serif;
+  --font-label: 'Cinzel', 'Cormorant Garamond', serif;
+
+  /* ---- Type scale ---- */
+  --step-caption: clamp(0.68rem, 0.62rem + 0.3vw, 0.78rem);
+  --step-body: clamp(1rem, 0.95rem + 0.25vw, 1.15rem);
+  --step-lead: clamp(1.15rem, 1.05rem + 0.4vw, 1.4rem);
+  --step-h3: clamp(1.5rem, 1.3rem + 0.8vw, 1.9rem);
+  --step-h2: clamp(2rem, 1.6rem + 1.6vw, 2.9rem);
+  --step-h1: clamp(2.6rem, 1.9rem + 2.8vw, 4.4rem);
+  --step-display: clamp(3.2rem, 2.2rem + 4vw, 5.6rem);
+
+  /* ---- Spacing ---- */
+  --space-2xs: 0.4rem;
+  --space-xs: 0.75rem;
+  --space-sm: 1.25rem;
+  --space-md: 2rem;
+  --space-lg: 3.25rem;
+  --space-xl: 5rem;
+  --space-2xl: 7.5rem;
+
+  /* ---- Layout ---- */
+  --content-max: 640px;
+  --frame-inset: clamp(10px, 3vw, 22px);
+  --radius-soft: 2px;
+
+  /* ---- Motion ---- */
+  --ease-invite: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 0.35s;
+  --dur-med: 0.7s;
+  --dur-slow: 1.4s;
+
+  /* ---- Shadow (used sparingly) ---- */
+  --shadow-card: 0 12px 30px -18px rgba(58, 35, 24, 0.35);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0.01s;
+    --dur-med: 0.01s;
+    --dur-slow: 0.01s;
+  }
+}

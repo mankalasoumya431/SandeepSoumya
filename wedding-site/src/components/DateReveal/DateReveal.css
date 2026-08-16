@@ -1,0 +1,10 @@
+.date-reveal {
+  text-align: center;
+}
+
+.date-reveal__time {
+  margin-top: var(--space-sm);
+  font-style: italic;
+  color: var(--color-ink-soft);
+  font-size: var(--step-lead);
+}
