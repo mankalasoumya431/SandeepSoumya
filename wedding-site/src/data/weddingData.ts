@@ -117,7 +117,7 @@ venue:  [
 
   // Configure once here — every component reads from this single value.
   // Drop a wide couple photo at public/images/couple.jpg and set:
-   heroPhotoUrl: '/images/couple.jpeg',
+   heroPhotoUrl: 'images/couple.jpeg',
   youtubeUrl: null,
 
   hashtag: '#sandeepWedsSoumya',
