@@ -11,7 +11,7 @@ export function CalendarButton({ event }: CalendarButtonProps) {
   const url = buildGoogleCalendarUrl({
     title: `${event.title} — sandeepvardhan & Soumya`,
     description: event.description,
-    location: weddingData.venue.mapQuery,
+    location: weddingData.venue[0].mapQuery,
     date: event.date,
     startTime: event.startTime,
     endTime: event.endTime ?? event.startTime,

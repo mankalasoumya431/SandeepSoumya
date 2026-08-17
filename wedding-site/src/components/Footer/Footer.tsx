@@ -1,7 +1,7 @@
 import { Monogram } from '../Monogram/Monogram';
 import { LotusMotif } from '../LotusMotif/LotusMotif';
 import type { WeddingData } from '../../types/wedding';
-import '../Footer.css';
+import './Footer.css';
 
 interface FooterProps {
   data: WeddingData;
