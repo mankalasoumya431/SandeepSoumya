@@ -10,6 +10,8 @@ import { VenueSection } from './components/VenueSection/VenueSection';
 import { Footer } from './components/Footer/Footer';
 import { weddingData } from './data/weddingData';
 import './App.css';
+import { TempleSilhouette } from './components/TempleSilhouette/TempleSilhouette';
+import { RadhaKrishna } from './components/RadhaKrishna/RadhaKrishna';
 
 const INTRO_SEEN_KEY = 'invitation-opened';
 
@@ -41,6 +43,7 @@ export default function App() {
         <span className="app__frame-corner app__frame-corner--br" aria-hidden="true" />
         <main className="app__content">
           <Hero data={weddingData} />
+          <TempleSilhouette className="section-divider" />
           <CoupleSection data={weddingData} />
           <DateReveal data={weddingData} />
           <EventsSection data={weddingData} />

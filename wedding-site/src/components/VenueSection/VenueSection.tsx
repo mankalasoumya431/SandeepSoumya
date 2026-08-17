@@ -19,12 +19,12 @@ export function VenueSection({ data }: VenueSectionProps) {
         <div ref={ref} className="reveal">
           {/* <span className="section__eyebrow">Venues</span> */}
 
-          <div className="venue__cards">
+          <div className="venue__cards" >
             {data.venue.map((venue) => {
               const mapsUrl = buildGoogleMapsUrl(venue.mapQuery);
 
               return (
-                <article className="venue__card" key={venue.name}>
+                <article className="venue__card" key={venue.name} style={{marginTop:'10px'}}>
                   <span className="section__eyebrow">{venue.venue}</span>
 
                   <h2 className="section__title">

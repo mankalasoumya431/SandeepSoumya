@@ -67,7 +67,7 @@
 @media (max-width: 620px) {
   .couple__grid {
     grid-template-columns: 1fr;
-    gap: var(--space-lg);
+    gap: var(--space-md);
   }
 
   .couple__amp {

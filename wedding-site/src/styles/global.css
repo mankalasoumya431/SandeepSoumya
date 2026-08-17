@@ -87,7 +87,7 @@ body.intro-lock {
 /* ---- Shared section rhythm ---- */
 .section {
   position: relative;
-  padding: var(--space-2xl) var(--frame-inset);
+  padding: var(--space-xl) var(--frame-inset);
   max-width: var(--content-max);
   margin: 0 auto;
 }
