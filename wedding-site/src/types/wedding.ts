@@ -37,7 +37,9 @@ export interface VenueInfo {
   addressLines: string[];
   mapQuery: string;
   mapEmbedQuery: string;
+  venue:string
 }
+export type VenueInfoList = VenueInfo[];
 
 export interface CalendarInfo {
   title: string;
@@ -60,7 +62,7 @@ export interface WeddingData {
   weddingTime: string; // "10:35 AM"
   events: WeddingEvent[];
   dressCode: DressCodeEntry[];
-  venue: VenueInfo;
+  venue: VenueInfoList;
   youtubeUrl: string | null;
   hashtag: string;
   /** Optional couple portrait for the Hero, e.g. '/images/couple.jpg'. */

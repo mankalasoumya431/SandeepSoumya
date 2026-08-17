@@ -88,7 +88,7 @@ export const weddingData: WeddingData = {
       swatches: ['#7A1F2B', '#B8860B', '#5A1420'],
     },
   ],
-venue: [
+venue:  [
   {
     name: 'Manda Ram Reddy Convention',
     teluguName: 'మందా రాంరెడ్డి కన్వెన్షన్',
