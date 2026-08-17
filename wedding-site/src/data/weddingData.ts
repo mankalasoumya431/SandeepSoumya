@@ -31,7 +31,7 @@ export const weddingData: WeddingData = {
 
   weddingDate: '2026-09-04',
   weddingDisplayDate: '4th September 2026',
-  weddingDay: 'Sunday',
+  weddingDay: 'Friday',
   weddingTime: '10:35 AM',
 
   events: [
@@ -45,7 +45,7 @@ export const weddingData: WeddingData = {
       date: '2026-09-04',
       startTime: '10:35',
       endTime: '11:45',
-      displayDate: '4th September 2026 · Sunday',
+      displayDate: '4th September 2026 · Friday',
       displayTime: '10:35 AM',
       
     },
