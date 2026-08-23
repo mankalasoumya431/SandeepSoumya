@@ -21,7 +21,7 @@ export function DateReveal({ data }: DateRevealProps) {
             {data.weddingDisplayDate}
             <span className="section__title-telugu">{data.weddingDay}</span>
           </h2>
-          <p className="date-reveal__time">Ceremony begins {data.weddingTime}</p>
+          <p className="date-reveal__time">Muhurtham {data.weddingTime}</p>
 
           <Countdown weddingDate={data.weddingDate} weddingTime={data.weddingTime} />
         </div>
