@@ -21,7 +21,7 @@ export const weddingData: WeddingData = {
     },
   },
 
-  invitationHeading: "You're Invited",
+  invitationHeading: "The Mankala Family cordially invites you to celebrate the wedding of",
 
   sacredText: 'ॐ శ్రీ గణేశాయ నమః',
   sacredTransliteration: 'Om Sri Ganeshaya Namah',

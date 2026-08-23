@@ -34,7 +34,17 @@ export function InvitationIntro({ data, onOpen }: InvitationIntroProps) {
       <div className="intro__frame">
         <p className="intro__eyebrow reveal-in">{data.sacredTransliteration}</p>
 
-        <h1 className="intro__heading reveal-in">{data.invitationHeading}</h1>
+        <p className="intro__family reveal-in">
+ Mankala's Family
+</p>
+
+<h1 className="intro__heading reveal-in">
+  cordially invites you to
+  <br />
+  celebrate the
+  <br />
+  wedding of
+</h1>
 
         <div className="intro__seal-wrap reveal-in">
           <InvitationSeal onActivate={handleActivate} isOpening={isOpening} />

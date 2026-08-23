@@ -24,7 +24,7 @@ export function VenueSection({ data }: VenueSectionProps) {
               const mapsUrl = buildGoogleMapsUrl(venue.mapQuery);
 
               return (
-                <article className="venue__card" key={venue.name} style={{marginTop:'10px'}}>
+                <article className="venue__card" key={venue.name} style={{marginTop:'20px'}}>
                   <span className="section__eyebrow" style={{fontSize:'15px'}}>{venue.venue}</span>
 
                   <h2 className="section__title">

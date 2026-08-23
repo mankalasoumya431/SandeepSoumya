@@ -1,7 +1,7 @@
 .footer {
   position: relative;
   overflow: hidden;
-  padding: var(--space-2xl) var(--frame-inset) var(--space-xl);
+  padding: var(--space-md) var(--frame-inset) var(--space-xl);
   text-align: center;
   display: flex;
   flex-direction: column;

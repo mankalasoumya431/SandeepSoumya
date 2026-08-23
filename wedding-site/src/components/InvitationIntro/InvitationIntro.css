@@ -143,3 +143,18 @@
     padding: var(--space-md);
   }
 }
+.intro__family {
+  margin: 0 0 24px;
+  font-size: clamp(2.2rem, 8vw, 2.8rem);
+  line-height: 1.2;
+  font-weight: 400;
+  text-align: center;
+}
+
+.intro__heading {
+  margin: 0;
+  font-size: clamp(1.25rem, 4.5vw, 1.6rem);
+  line-height: 1.5;
+  font-weight: 400;
+  text-align: center;
+}
