@@ -7,15 +7,36 @@ interface CoupleSectionProps {
   data: WeddingData;
 }
 
-function CoupleBlock({ person, role }: { person: FamilyInfo; role: string }) {
+function CoupleBlock({
+  person,
+  role,
+}: {
+  person: FamilyInfo;
+  role: string;
+}) {
   const ref = useReveal<HTMLDivElement>();
+
+  const prefix = role === 'Groom' ? 'చి.' : 'చి. ల. సౌ.';
+
   return (
     <div ref={ref} className="reveal couple__block">
       <span className="couple__role">{role}</span>
-      <h3 className="couple__name">{person.personName}</h3>
-      <p className="couple__name-telugu">{person.personTelugu}</p>
-      <p className="couple__parents">{person.parents}</p>
-      <p className="couple__parents-telugu">{person.parentsTelugu}</p>
+
+      <h3 className="couple__name">
+        {person.personName}
+      </h3>
+
+      <p className="couple__name-telugu">
+         {prefix}  {person.personTelugu}
+      </p>
+
+      <p className="couple__parents">
+        {person.parents}
+      </p>
+
+      <p className="couple__parents-telugu">
+        {person.parentsTelugu}
+      </p>
     </div>
   );
 }
