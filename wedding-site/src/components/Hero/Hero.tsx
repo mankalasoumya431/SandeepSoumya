@@ -33,13 +33,13 @@ export function Hero({ data }: HeroProps) {
           className="hero__photo"
         />
         <h1 className="hero__names">
-          <span className="hero__name">{data.couple.groom.personName}</span>
-          <span className="hero__weds">weds</span>
           <span className="hero__name">{data.couple.bride.personName}</span>
+          <span className="hero__weds">weds</span>
+          <span className="hero__name">{data.couple.groom.personName}</span>
         </h1>
 
         <p className="hero__names-telugu">
-          {data.couple.groom.personTelugu} &nbsp;·&nbsp; {data.couple.bride.personTelugu}
+          {data.couple.bride.personTelugu} &nbsp;·&nbsp; {data.couple.groom.personTelugu}
         </p>
          
 

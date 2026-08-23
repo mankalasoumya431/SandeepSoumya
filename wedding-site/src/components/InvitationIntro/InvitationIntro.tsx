@@ -41,7 +41,7 @@ export function InvitationIntro({ data, onOpen }: InvitationIntroProps) {
         </div>
 
         <p className="intro__names reveal-in">
-          {data.couple.groom.personName.split(' ').pop()} &amp; {data.couple.bride.personName}
+          {data.couple.bride.personName.split(' ').pop()} &amp; {data.couple.groom.personName}
         </p>
 
         <button

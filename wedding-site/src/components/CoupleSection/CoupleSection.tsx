@@ -32,11 +32,11 @@ export function CoupleSection({ data }: CoupleSectionProps) {
         </h2>
 
         <div className="couple__grid">
-          <CoupleBlock person={data.couple.groom} role="Groom" />
+          <CoupleBlock person={data.couple.bride} role="Groom" />
           <div className="couple__amp" aria-hidden="true">
             &amp;
           </div>
-          <CoupleBlock person={data.couple.bride} role="Bride" />
+          <CoupleBlock person={data.couple.groom} role="Bride" />
         </div>
       </section>
     </>

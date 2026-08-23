@@ -25,7 +25,7 @@ export function VenueSection({ data }: VenueSectionProps) {
 
               return (
                 <article className="venue__card" key={venue.name} style={{marginTop:'10px'}}>
-                  <span className="section__eyebrow">{venue.venue}</span>
+                  <span className="section__eyebrow" style={{fontSize:'15px'}}>{venue.venue}</span>
 
                   <h2 className="section__title">
                     {venue.name}

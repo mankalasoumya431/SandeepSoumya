@@ -60,3 +60,8 @@
   font-style: italic;
   max-width: 34ch;
 }
+.footer__invited-by {
+  font-size: 1.3rem;
+  font-weight: 500;
+  margin: 0 0 8px;
+}

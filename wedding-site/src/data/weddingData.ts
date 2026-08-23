@@ -34,36 +34,60 @@ export const weddingData: WeddingData = {
   weddingDay: 'Sunday',
   weddingTime: '10:35 AM',
 
-  events: [
-    {
-      id: 'muhurtham',
-      title: 'Wedding Muhurtham',
-      teluguTitle: 'ముహూర్తం',
-      description:
-        'The sacred wedding rites performed at the auspicious hour, uniting two souls in the presence of family and Agni.',
-      audience: 'All invited guests',
-      date: '2026-09-04',
-      startTime: '10:35',
-      endTime: '11:45',
-      displayDate: '4th September 2026 · Sunday',
-      displayTime: '10:35 AM',
-      
-    },
-    {
-      id: 'reception',
-      title: 'Reception',
-      teluguTitle: 'రిసెప్షన్',
-      description:
-        'An evening of celebration, fine dining and dancing as we honour the newly married couple.',
-      audience: 'All invited guests',
-      date: '2026-09-05',
-      startTime: '19:00',
-      endTime: '22:00',
-      displayDate: '5th september 2026 · Saturday',
-      displayTime: '7:00 PM onwards',
-    },
-  
-  ],
+ events: [
+  {
+    id: 'haldi',
+    title: 'Haldi',
+    teluguTitle: 'హల్దీ',
+    description:
+      'A joyful pre-wedding celebration filled with turmeric, laughter and blessings from family and loved ones.',
+    audience: 'All invited guests',
+    date: '2026-09-02',
+    startTime: '16:00',
+    endTime: '',
+    displayDate: '2nd September 2026 · Wednesday',
+    displayTime: '4:00 PM onwards',
+  },
+  {
+    id: 'pellikuthuru',
+    title: 'Pellikuthuru',
+    teluguTitle: 'పెళ్లికూతురు',
+    description:
+      'A beautiful traditional ceremony celebrating the bride-to-be with family, blessings and cherished customs.',
+    audience: 'All invited guests',
+    date: '2026-09-03',
+    startTime: '12:00',
+    endTime: '',
+    displayDate: '3rd September 2026 · Thursday',
+    displayTime: '12:00 PM onwards',
+  },
+  {
+    id: 'muhurtham',
+    title: 'Wedding Muhurtham',
+    teluguTitle: 'ముహూర్తం',
+    description:
+      'The sacred wedding rites performed at the auspicious hour, uniting two souls in the presence of family and Agni.',
+    audience: 'All invited guests',
+    date: '2026-09-04',
+    startTime: '10:35',
+    endTime: '11:45',
+    displayDate: '4th September 2026 · Friday',
+    displayTime: '10:35 AM',
+  },
+  {
+    id: 'reception',
+    title: 'Reception',
+    teluguTitle: 'రిసెప్షన్',
+    description:
+      'An evening of celebration, fine dining and dancing as we honour the newly married couple.',
+    audience: 'All invited guests',
+    date: '2026-09-05',
+    startTime: '19:00',
+    endTime: '22:00',
+    displayDate: '5th September 2026 · Saturday',
+    displayTime: '7:00 PM onwards',
+  },
+],
 
   dressCode: [
     {
@@ -120,7 +144,7 @@ venue:  [
    heroPhotoUrl: 'images/couple.jpeg',
   youtubeUrl: null,
 
-  hashtag: '#sandeepWedsSoumya',
+  hashtag: '#SoumyaWedssandeep',
 };
 
 export default weddingData;
