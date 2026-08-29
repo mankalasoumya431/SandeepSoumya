@@ -32,7 +32,7 @@ export const weddingData: WeddingData = {
   weddingDate: '2026-09-04',
   weddingDisplayDate: '4th September 2026',
   weddingDay: 'Friday',
-  weddingTime: '10:35 AM',
+  weddingTime: '10:28 AM',
 
  events: [
   {
@@ -69,10 +69,10 @@ export const weddingData: WeddingData = {
       'The sacred wedding rites performed at the auspicious hour, uniting two souls in the presence of family and Agni.',
     audience: 'All invited guests',
     date: '2026-09-04',
-    startTime: '10:35',
+    startTime: '10:28',
     endTime: '11:45',
     displayDate: '4th September 2026 · Friday',
-    displayTime: '10:35 AM',
+    displayTime: '10:28 AM',
   },
   {
     id: 'reception',
